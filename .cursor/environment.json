@@ -1,0 +1,4 @@
+{
+  "name": "Agentic Story Pipeline",
+  "install": "pip install --user -r requirements.txt"
+}
